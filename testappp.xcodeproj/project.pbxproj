@@ -6,13 +6,36 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		49094F642E5A5CE900A49386 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = 49094F632E5A5CE900A49386 /* GoogleMobileAds */; };
+		49BAF3682E5B54E700083ABD /* ReceiptParser in Frameworks */ = {isa = PBXBuildFile; productRef = 49BAF3672E5B54E700083ABD /* ReceiptParser */; };
+		49BAF36A2E5B54E700083ABD /* RevenueCat in Frameworks */ = {isa = PBXBuildFile; productRef = 49BAF3692E5B54E700083ABD /* RevenueCat */; };
+		49BAF36C2E5B54E700083ABD /* RevenueCatUI in Frameworks */ = {isa = PBXBuildFile; productRef = 49BAF36B2E5B54E700083ABD /* RevenueCatUI */; };
+		49BAF36E2E5B54E700083ABD /* RevenueCat_CustomEntitlementComputation in Frameworks */ = {isa = PBXBuildFile; productRef = 49BAF36D2E5B54E700083ABD /* RevenueCat_CustomEntitlementComputation */; };
+		49BAF3732E5B5B1600083ABD /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 49BAF3722E5B5B1600083ABD /* StoreKit.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		49094F542E5A5CBA00A49386 /* testappp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = testappp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		49BAF3722E5B5B1600083ABD /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		49094F662E5A5D7D00A49386 /* Exceptions for "testappp" folder in "testappp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 49094F532E5A5CBA00A49386 /* testappp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		49094F562E5A5CBA00A49386 /* testappp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				49094F662E5A5D7D00A49386 /* Exceptions for "testappp" folder in "testappp" target */,
+			);
 			path = testappp;
 			sourceTree = "<group>";
 		};
@@ -23,6 +46,12 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				49BAF36C2E5B54E700083ABD /* RevenueCatUI in Frameworks */,
+				49BAF36E2E5B54E700083ABD /* RevenueCat_CustomEntitlementComputation in Frameworks */,
+				49BAF3682E5B54E700083ABD /* ReceiptParser in Frameworks */,
+				49BAF3732E5B5B1600083ABD /* StoreKit.framework in Frameworks */,
+				49094F642E5A5CE900A49386 /* GoogleMobileAds in Frameworks */,
+				49BAF36A2E5B54E700083ABD /* RevenueCat in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,6 +62,7 @@
 			isa = PBXGroup;
 			children = (
 				49094F562E5A5CBA00A49386 /* testappp */,
+				49BAF3712E5B5B1600083ABD /* Frameworks */,
 				49094F552E5A5CBA00A49386 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +73,14 @@
 				49094F542E5A5CBA00A49386 /* testappp.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		49BAF3712E5B5B1600083ABD /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				49BAF3722E5B5B1600083ABD /* StoreKit.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -65,6 +103,11 @@
 			);
 			name = testappp;
 			packageProductDependencies = (
+				49094F632E5A5CE900A49386 /* GoogleMobileAds */,
+				49BAF3672E5B54E700083ABD /* ReceiptParser */,
+				49BAF3692E5B54E700083ABD /* RevenueCat */,
+				49BAF36B2E5B54E700083ABD /* RevenueCatUI */,
+				49BAF36D2E5B54E700083ABD /* RevenueCat_CustomEntitlementComputation */,
 			);
 			productName = testappp;
 			productReference = 49094F542E5A5CBA00A49386 /* testappp.app */;
@@ -94,6 +137,10 @@
 			);
 			mainGroup = 49094F4B2E5A5CBA00A49386;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				49094F622E5A5CE900A49386 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+				49BAF3662E5B54E700083ABD /* XCRemoteSwiftPackageReference "purchases-ios" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 49094F552E5A5CBA00A49386 /* Products */;
 			projectDirPath = "";
@@ -256,6 +303,7 @@
 				DEVELOPMENT_TEAM = QMD8BLY8VV;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = testappp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -284,6 +332,7 @@
 				DEVELOPMENT_TEAM = QMD8BLY8VV;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = testappp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -324,6 +373,53 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		49094F622E5A5CE900A49386 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.9.0;
+			};
+		};
+		49BAF3662E5B54E700083ABD /* XCRemoteSwiftPackageReference "purchases-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/RevenueCat/purchases-ios.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.35.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		49094F632E5A5CE900A49386 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49094F622E5A5CE900A49386 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+		49BAF3672E5B54E700083ABD /* ReceiptParser */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49BAF3662E5B54E700083ABD /* XCRemoteSwiftPackageReference "purchases-ios" */;
+			productName = ReceiptParser;
+		};
+		49BAF3692E5B54E700083ABD /* RevenueCat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49BAF3662E5B54E700083ABD /* XCRemoteSwiftPackageReference "purchases-ios" */;
+			productName = RevenueCat;
+		};
+		49BAF36B2E5B54E700083ABD /* RevenueCatUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49BAF3662E5B54E700083ABD /* XCRemoteSwiftPackageReference "purchases-ios" */;
+			productName = RevenueCatUI;
+		};
+		49BAF36D2E5B54E700083ABD /* RevenueCat_CustomEntitlementComputation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49BAF3662E5B54E700083ABD /* XCRemoteSwiftPackageReference "purchases-ios" */;
+			productName = RevenueCat_CustomEntitlementComputation;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 49094F4C2E5A5CBA00A49386 /* Project object */;
 }
